@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download the HCSO CAD</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:radial-gradient(900px 500px at 50% -10%,#3b3122,#0f1214);background-color:#0f1214;color:#eef0ec;font:16px/1.6 "Segoe UI",system-ui,sans-serif;min-height:100vh}
+main{max-width:560px;margin:auto;padding:8vh 20px;text-align:center}
+.star{width:84px;height:84px;margin:auto;background:linear-gradient(145deg,#f6dc93,#a67c28);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+h1{font-family:Bahnschrift,"Segoe UI",sans-serif;line-height:1.2}
+a{display:inline-block;background:#d6ae55;color:#1b1508;font-weight:700;padding:16px 34px;border-radius:6px;text-decoration:none}
+ol{text-align:left;background:#191e21;border:1px solid #333d42;border-radius:8px;padding:18px 18px 18px 40px;margin-top:32px}
+small{display:block;color:#98a4a3;margin-top:10px}
+</style></head><body><main>
+<div class="star"></div>
+<h1>Harris County Sheriff’s Office<br>CAD</h1>
+<p>Computer aided dispatch for our ER:LC roleplay server.</p>
+<a id="dl" href="#">Download for Windows</a>
+<small>Windows 64-bit. You need an access code from staff.</small>
+<ol>
+<li>Right-click the downloaded zip and choose <b>Extract All</b>.</li>
+<li>Open the folder and run <b>HCSO CAD.exe</b>. If Windows warns you, click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>Enter the server address from staff and click <b>Join</b>.</li>
+<li>Sign in with your callsign and access code.</li>
+</ol>
+</main>
+<script>
+// On GitHub Pages the link is worked out from the page address.
+// Hosting somewhere else? Put your file's link between the quotes.
+const CUSTOM_LINK = '';
+const user = location.hostname.split('.')[0], repo = location.pathname.split('/')[1];
+document.getElementById('dl').href = CUSTOM_LINK ||
+  `https://github.com/${user}/${repo}/releases/latest/download/HCSO-CAD-App.zip`;
+</script>
+</body></html>
